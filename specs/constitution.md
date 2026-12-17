@@ -22,7 +22,9 @@ All product and engineering context **shall** live in Markdown under `specs/`. N
 | **`specs/engineering/`**  | Tech stack, coding standards, development process, folder structure, and other conventions.          |
 |                           | `engineering/tech-stack.md` – Stack and constraints.                                                     |
 |                           | `engineering/coding-standards.md` – Style, DDD, service layer, errors/linting.                           |
+|                           | `engineering/test-automation-patterns.md` – Project-wide Playwright test patterns and page objects.    |
 |                           | `engineering/development-process.md` – Spec-first, feature-by-feature, review pauses, progress tracking. |
+|                           | `engineering/pipelines.md` – Requirements for CI pipelines, including the GitHub Actions Playwright test workflow. |
 | **`specs/` (root)**       |                                                                                                          |
 |                           | `constitution.md` – This file: the supreme reference for how we work.                                    |
 |                           | `PROGRESS.md` – The single checklist of what’s done per feature; updated after each feature.             |
@@ -35,7 +37,7 @@ All product and engineering context **shall** live in Markdown under `specs/`. N
 
 Cursor rules in `.cursor/rules/` (`.mdc` files with YAML frontmatter) **shall** give the AI persistent, project-specific instructions that match this constitution.
 
-**Required:** An always-apply rule that directs the AI to read and follow the specs under `specs/`—including `specs/product/vision.md`, `specs/design/theme.md`, `specs/engineering/tech-stack.md`, `specs/engineering/coding-standards.md`, and `specs/engineering/development-process.md`—and to use the relevant file in `specs/features/` for each feature. When something is unclear, the AI **shall** ask the user before implementing.
+**Required:** An always-apply rule that directs the AI to read and follow the specs under `specs/`—including `specs/product/vision.md`, `specs/design/theme.md`, `specs/engineering/tech-stack.md`, `specs/engineering/coding-standards.md`, `specs/engineering/test-automation-patterns.md` when authoring or refactoring Playwright tests, `specs/engineering/pipelines.md` when creating or modifying CI pipelines, and `specs/engineering/development-process.md`—and to use the relevant file in `specs/features/` for each feature. When something is unclear, the AI **shall** ask the user before implementing.
 
 **Optional:** File-specific rules (e.g. TypeScript, React, Express) may be added to lock in conventions; keep them short. If `specs/engineering/coding-standards.md` already covers a topic, the "read the specs" rule may suffice.
 
